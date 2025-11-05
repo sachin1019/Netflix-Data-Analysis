@@ -54,3 +54,7 @@ The project demonstrates data cleaning, transformation, and storytelling using *
 ---
 
 ✨ *This project demonstrates the use of Power BI for transforming raw entertainment data into meaningful visual stories that inform strategy and highlight audience behavior.*
+
+
+<img width="1672" height="883" alt="image" src="https://github.com/user-attachments/assets/0bce3d2b-89c7-4b50-9a82-585871649657" />
+
